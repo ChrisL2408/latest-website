@@ -6,8 +6,15 @@ permalink: /writing/
 
 # Writing
 
-A collection of thoughts, reflections, and essays. For more, check out my [Substack](https://substack.com/@clevan).
+A collection of thoughts, reflections, and essays. For more, check out my [Substack](https://chrisearlysignals.substack.com/).
 
+
+## startup guides
+
+- [how to win your first 30 days at a startup.](/first-30-days-at-a-startup)
+- [how to win the startup interview process.](/winning-the-startup-interview)
+- [how to pick the right startup to join.](/picking-the-right-startup)
+- [how to break into startups as a non-technical.](/breaking-into-startups)
 
 ## life updates
 

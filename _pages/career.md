@@ -9,7 +9,7 @@ description: "Career TL;DR: VC internships at Inovia and White Star, building Fr
 
 The TL;DR, from first internship to now.
 
-- **Growth Lead, [NationGraph](https://nationgraph.com)** (Toronto): building the growth engine at a startup bringing transparency to government procurement. I turn public-sector buying signals into repeatable growth systems, from outbound workflows to the internal tooling that keeps a small team moving fast. We closed an [$18M Series A led by Menlo Ventures](https://menlovc.com/perspective/nationgraph-leveling-the-playing-field-in-government-procurement/). More on [why I left VC to go build](/why-i-left-vc-to-go-build).
+- **Growth Lead, [NationGraph](https://nationgraph.com)** (Toronto): I lead growth and was promoted within my first 60 days. Most of my time goes to engineering inbound and outbound systems that scale our top-of-funnel, alongside events, partnerships and getting NationGraph in front of the right people in the startup ecosystem. We closed an [$18M Series A led by Menlo Ventures](https://menlovc.com/perspective/nationgraph-leveling-the-playing-field-in-government-procurement/). More on [why I left VC to go build](/why-i-left-vc-to-go-build).
 - **Investor, [Panache Ventures](https://www.panache.vc/)**: backing pre-seed and seed Canadian-rooted startups.
 - **[Front Row Ventures](https://frontrow.ventures/)** (during undergrad): helped build a student-run venture fund from scratch to a $5M fund, starting on business development and moving to the investment team. More in my [Front Row Ventures lessons](/writing/front-row-ventures).
 - **Venture internships, [Inovia Capital](https://www.inovia.vc/) and [White Star Capital](https://whitestarcapital.com/)**: my first seats at the table in venture.
